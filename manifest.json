@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Мелок — из Библиотеки МЭШ",
+  "description": "Передаёт выбранный учителем текст и адрес материала в локальный банк заданий.",
+  "version": "1.0.0",
+  "permissions": ["contextMenus"],
+  "background": {"service_worker": "menu.js"}
+}
