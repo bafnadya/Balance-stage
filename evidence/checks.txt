@@ -1,0 +1,19 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> my-app@0.0.0 test
+> node tests/analysis.mjs && node tests/ranking.mjs && node tests/mesh.mjs
+
+Баллы [
+  100, 80, 80, 80, 80, 60,
+   60, 60, 60, 40, 40, 40,
+   20, 20, 20
+]
+40 80 4 5 6
+50 80 6 3 6
+60 80 6 3 6
+50 90 6 6 3
+Сумма 42 Тем 12 Заданий 21
+Границы, правки, допуск заданий, экспорт — OK
+{ col: 2, ok: 6, n: 12, exact: 1 }
+{ col: 3, ok: 8, n: 9, exact: 5 }
+OK http://localhost:3000/#mesh=%7B%22source%22%3A%22https%3A%2F%2Fuchebnik.mos.ru%2Fmaterial_view%2Fatomic_objects%2F123%22%2C%22text%22%3A%227%20%E2%88%92%207%22%7D
